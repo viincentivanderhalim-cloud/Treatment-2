@@ -1,0 +1,1 @@
+const arr=JSON.parse(localStorage.getItem('layanan')||'[]');const tb=document.getElementById('tbody');arr.forEach((x,i)=>tb.innerHTML+=`<tr><td>${i+1}</td><td>${x.nama}</td><td>${x.nim}</td><td>${x.layanan}</td><td>${x.keterangan}</td></tr>`);
